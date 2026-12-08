@@ -1,0 +1,80 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"  As a mobile app user
+  I want to log in with valid or invalid credentials
+  So that I can access or be denied access appropriately","361","Login with multiple user types","","2026-12-08","broken","2026-12-08","","User Authentication","Login with multiple user types",""
+"  As a logged-in user
+  I want to filter and sort the product list
+  So that I can find products more easily","306","Sort products Z to A","","2026-12-08","broken","2026-12-08","","Product Filtering and Sorting","Sort products Z to A",""
+"  As a logged-in user
+  I want to manage products in my cart
+  So that I can review and proceed to checkout","344","Cart total matches sum of individual product prices","","2026-12-08","broken","2026-12-08","","Shopping Cart","Cart total matches sum of individual product prices",""
+"  As a logged-in user
+  I want to filter and sort the product list
+  So that I can find products more easily","321","Sort products A to Z","","2026-12-08","broken","2026-12-08","","Product Filtering and Sorting","Sort products A to Z",""
+"  As a logged-in user
+  I want to manage products in my cart
+  So that I can review and proceed to checkout","360","Continue shopping returns to products page","","2026-12-08","broken","2026-12-08","","Shopping Cart","Continue shopping returns to products page",""
+"  As a logged-in user
+  I want to manage products in my cart
+  So that I can review and proceed to checkout","347","Remove a product from within the cart","","2026-12-08","broken","2026-12-08","","Shopping Cart","Remove a product from within the cart",""
+"  As a mobile app user
+  I want to log in with valid or invalid credentials
+  So that I can access or be denied access appropriately","310","Login with multiple user types","","2026-12-08","broken","2026-12-08","","User Authentication","Login with multiple user types",""
+"  As a logged-in user
+  I want to access the navigation menu
+  So that I can log out or use other menu features","342","Geo location opens from navigation menu","","2026-12-08","broken","2026-12-08","","Navigation Menu","Geo location opens from navigation menu",""
+"  As a mobile app user
+  I want to log in with valid or invalid credentials
+  So that I can access or be denied access appropriately","372","Valid login with standard user","","2026-12-08","broken","2026-12-08","","User Authentication","Valid login with standard user",""
+"  As a logged-in user
+  I want to manage products in my cart
+  So that I can review and proceed to checkout","393","Checkout button navigates to address page","","2026-12-08","broken","2026-12-08","","Shopping Cart","Checkout button navigates to address page",""
+"","333","Verify User is able to open the qr scanner","","2026-12-08","broken","2026-12-08","","Navbar functionality","Verify User is able to open the qr scanner",""
+"  As a logged-in user
+  I want to manage products in my cart
+  So that I can review and proceed to checkout","367","Add multiple different products to cart","","2026-12-08","broken","2026-12-08","","Shopping Cart","Add multiple different products to cart",""
+"  As a logged-in user
+  I want to access the navigation menu
+  So that I can log out or use other menu features","339","Navigation menu opens successfully","","2026-12-08","broken","2026-12-08","","Navigation Menu","Navigation menu opens successfully",""
+"  As a logged-in user
+  I want to complete a full purchase
+  So that I can verify the entire checkout journey works correctly","315","Complete purchase flow from login to order confirmation","","2026-12-08","broken","2026-12-08","","End-to-End Purchase Flow","Complete purchase flow from login to order confirmation",""
+"  As a logged-in user
+  I want to access the navigation menu
+  So that I can log out or use other menu features","343","QR code scanner opens from navigation menu","","2026-12-08","broken","2026-12-08","","Navigation Menu","QR code scanner opens from navigation menu",""
+"  As a logged-in user
+  I want to manage products in my cart
+  So that I can review and proceed to checkout","319","Reset app state clears the cart","","2026-12-08","broken","2026-12-08","","Shopping Cart","Reset app state clears the cart",""
+"  As a logged-in user
+  I want to access the navigation menu
+  So that I can log out or use other menu features","348","User can logout via navigation menu","","2026-12-08","broken","2026-12-08","","Navigation Menu","User can logout via navigation menu",""
+"  As a logged-in user
+  I want to filter and sort the product list
+  So that I can find products more easily","308","Sort products by price low to high","","2026-12-08","broken","2026-12-08","","Product Filtering and Sorting","Sort products by price low to high",""
+"","323","Valid logout","","2026-12-08","broken","2026-12-08","","Navbar functionality","Valid logout",""
+"","337","Verify User is able to handle maps","","2026-12-08","broken","2026-12-08","","Navbar functionality","Verify User is able to handle maps",""
+"  As a mobile app user
+  I want to log in with valid or invalid credentials
+  So that I can access or be denied access appropriately","320","Invalid login with wrong password shows error","","2026-12-08","broken","2026-12-08","","User Authentication","Invalid login with wrong password shows error",""
+"  As a logged-in user
+  I want to filter and sort the product list
+  So that I can find products more easily","342","Cancel sort dialog returns to products page","","2026-12-08","broken","2026-12-08","","Product Filtering and Sorting","Cancel sort dialog returns to products page",""
+"","497","Verify User is able to navigating to about webpage","","2026-12-08","broken","2026-12-08","","Navbar functionality","Verify User is able to navigating to about webpage",""
+"  As a logged-in user
+  I want to filter and sort the product list
+  So that I can find products more easily","361","Toggle product list view","","2026-12-08","broken","2026-12-08","","Product Filtering and Sorting","Toggle product list view",""
+"  As a logged-in user
+  I want to manage products in my cart
+  So that I can review and proceed to checkout","330","Remove a product from the products page","","2026-12-08","broken","2026-12-08","","Shopping Cart","Remove a product from the products page",""
+"  As a mobile app user
+  I want to log in with valid or invalid credentials
+  So that I can access or be denied access appropriately","336","Login with multiple user types","","2026-12-08","broken","2026-12-08","","User Authentication","Login with multiple user types",""
+"  As a logged-in user
+  I want to manage products in my cart
+  So that I can review and proceed to checkout","1435","Add single product and verify cart badge updates","","2026-12-08","broken","2026-12-08","","Shopping Cart","Add single product and verify cart badge updates",""
+"  As a logged-in user
+  I want to filter and sort the product list
+  So that I can find products more easily","336","Sort products by price high to low","","2026-12-08","broken","2026-12-08","","Product Filtering and Sorting","Sort products by price high to low",""
+"  As a mobile app user
+  I want to log in with valid or invalid credentials
+  So that I can access or be denied access appropriately","331","Login with multiple user types","","2026-12-08","broken","2026-12-08","","User Authentication","Login with multiple user types",""
