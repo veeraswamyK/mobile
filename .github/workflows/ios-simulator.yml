@@ -16,7 +16,7 @@ on:
   pull_request:
     branches: [master, develop]
   schedule:
-    - cron: '0 3 * * *'
+    - cron: ''
   workflow_dispatch:
 
 jobs:
